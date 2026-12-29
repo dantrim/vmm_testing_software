@@ -10,5 +10,5 @@ PySide2==5.13.2
 python-dateutil==2.8.1
 shiboken2==5.13.2
 six==1.13.0
-uproot==3.10.12
+uproot==5.7.5
 uproot-methods==0.7.1
